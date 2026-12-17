@@ -1,0 +1,11 @@
+---
+layout: post
+title:  "Scalable Multi-Task Inverse Reinforcement Learning"
+date:   2026-12-10 00:00:00 +00:00
+image: /images/marco.gif
+venue: ICLR 2027
+categories: research
+authors: "Allen Tran*, <strong>Jia Wan*</strong>, Nathan Kallus, Aurelien Bibaut"
+arxiv: https://arxiv.org/abs/2610.00758
+---
+    
